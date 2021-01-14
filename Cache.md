@@ -16,7 +16,6 @@ From `utils.file_utils`:
 
 - Cache home:
 ```python
-# Cache home:
 hf_cache_home = os.path.expanduser(
     os.getenv("HF_HOME", os.path.join(os.getenv("XDG_CACHE_HOME", "~/.cache"), "huggingface"))
 )
@@ -36,7 +35,6 @@ HF_METRICS_CACHE = Path(os.getenv("HF_METRICS_CACHE", default_metrics_cache_path
 
 - Modules cache:
 ```python
-# Modules cache:
 default_modules_cache_path = os.path.join(hf_cache_home, "modules")
 HF_MODULES_CACHE = Path(os.getenv("HF_MODULES_CACHE", default_modules_cache_path))
 ```
